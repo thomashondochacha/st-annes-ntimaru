@@ -50,3 +50,8 @@ Search for `[Insert` in `scripts/` to find every placeholder. Each is rendered w
 - The alumni claims, enrolment figures and competition references come from the supplied profile; official documents can replace or support them when provided.
 - WhatsApp uses `+254 721 366 449` because that is the only supplied contact number; change it in `scripts/lib.js` if the school uses a different WhatsApp line.
 - No fee amounts, official forms, leadership names or email addresses have been invented.
+---
+
+**Author:** Thomas Hondo Chacha — Software Engineer  
+**Website:** https://thomashondochacha.co.ke  
+**Email:** info@thomashondochacha.co.ke
